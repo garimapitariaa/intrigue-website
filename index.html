@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#10110f" />
+    <meta name="description" content="Intrigue — makes you think twice about everything you know." />
+    <title>Intrigue — Tune into a thought</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="experience" id="experience">
+      <div class="grain" aria-hidden="true"></div>
+      <div class="wash wash-one" aria-hidden="true"></div>
+      <div class="wash wash-two" aria-hidden="true"></div>
+
+      <header class="topline">
+        <a class="wordmark" href="#experience" aria-label="Intrigue home">INTRIGUE<span>®</span></a>
+        <div class="identity"><span class="live-dot"></span> PODCASTING CLUB <i>·</i> CHRIST UNIVERSITY</div>
+        <a class="social-link" href="https://www.instagram.com/intrigue.doc/" target="_blank" rel="noreferrer">FOLLOW THE FREQUENCY <span>↗</span></a>
+      </header>
+
+      <section class="stage" aria-live="polite">
+        <div class="intro">
+          <p class="eyebrow"><span class="index">01</span> &nbsp; A QUESTION IS A DOOR</p>
+          <h1 id="question">What if the<br />best advice <em>isn’t</em><br />advice at all?</h1>
+          <div class="episode-meta"><span id="series">ECHOES OF LEGACY</span><span class="meta-rule"></span><span id="episodeNo">EP. 01</span></div>
+          <p class="description" id="description">A conversation about the parts of a journey that never make it onto a résumé.</p>
+          <a class="listen" id="listenLink" href="https://www.youtube.com/@IntriguePodcastingClub" target="_blank" rel="noreferrer">
+            <span class="play-icon">▶</span><span>STEP INTO THE CONVERSATION</span><span class="listen-arrow">↗</span>
+          </a>
+        </div>
+
+        <div class="orbit" id="orbit" aria-label="Choose a conversation">
+          <div class="orbit-halo"></div>
+          <div class="orbit-ring ring-a"></div><div class="orbit-ring ring-b"></div>
+          <div class="core" id="core"><div class="core-inner"><span class="core-kicker">INTRIGUE / ON AIR</span><span class="core-mark">i<span>?</span></span><span class="core-caption">TUNE INTO A THOUGHT</span></div></div>
+          <button class="satellite sat-1 selected" data-episode="0" aria-label="Conversation one: Echoes of Legacy"><span class="sat-no">01</span><span class="sat-label">LEGACY</span></button>
+          <button class="satellite sat-2" data-episode="1" aria-label="Conversation two: Beyond the Resume"><span class="sat-no">02</span><span class="sat-label">THE WORK</span></button>
+          <button class="satellite sat-3" data-episode="2" aria-label="Conversation three: Campus Frequencies"><span class="sat-no">03</span><span class="sat-label">CAMPUS</span></button>
+          <span class="orbit-note note-top">SELECT A SIGNAL</span><span class="orbit-note note-bottom">MOVE CURSOR TO EXPLORE</span>
+        </div>
+
+        <aside class="side-note"><span class="side-line"></span><span>MAKES YOU THINK TWICE<br />ABOUT EVERYTHING YOU KNOW</span></aside>
+      </section>
+
+      <footer class="bottomline">
+        <div class="signal-status"><span class="equalizer"><b></b><b></b><b></b><b></b></span><span id="status">SIGNAL FOUND · BENGALURU, IN</span></div>
+        <div class="hint"><span class="key">←</span><span class="key">→</span> OR SCROLL TO SHIFT THE SIGNAL</div>
+        <button class="sound-toggle" id="motionToggle" aria-pressed="false"><span class="toggle-dot"></span><span id="motionLabel">MOTION ON</span></button>
+      </footer>
+      <div class="toast" id="toast" role="status"></div>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
